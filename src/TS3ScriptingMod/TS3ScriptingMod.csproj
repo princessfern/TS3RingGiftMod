@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net20</TargetFramework>
+        <LangVersion>latest</LangVersion>
+        <Nullable>warnings</Nullable>
+        <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+        <PlatformTarget>x86</PlatformTarget>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+        <PlatformTarget>x86</PlatformTarget>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Reference Include="mscorlib">
+            <HintPath>TS3Core\mscorlib.dll</HintPath>
+        </Reference>
+        <Reference Include="ScriptCore">
+            <HintPath>TS3Core\ScriptCore.dll</HintPath>
+        </Reference>
+        <Reference Include="SimIFace">
+            <HintPath>TS3Core\SimIFace.dll</HintPath>
+        </Reference>
+        <Reference Include="Sims3GameplayObjects">
+            <HintPath>TS3Core\Sims3GameplayObjects.dll</HintPath>
+        </Reference>
+        <Reference Include="Sims3GameplaySystems">
+            <HintPath>TS3Core\Sims3GameplaySystems.dll</HintPath>
+        </Reference>
+        <Reference Include="Sims3Metadata">
+            <HintPath>TS3Core\Sims3Metadata.dll</HintPath>
+        </Reference>
+        <Reference Include="Sims3StoreObjects">
+            <HintPath>TS3Core\Sims3StoreObjects.dll</HintPath>
+        </Reference>
+        <Reference Include="UI">
+            <HintPath>TS3Core\UI.dll</HintPath>
+        </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Update="XML\S3_simsmod.xml">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+    </ItemGroup>
+
+</Project>
